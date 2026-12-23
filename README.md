@@ -5,6 +5,7 @@
 ## 发布文章
 
 在 `_posts/` 下新建 Markdown 文件，文件名使用 `年-月-日-标题.md`，例如 `_posts/2026-12-23-新文章.md`：
+文章 front matter 中需要填写标题和日期，分类可选。
 
 ```markdown
 ---
