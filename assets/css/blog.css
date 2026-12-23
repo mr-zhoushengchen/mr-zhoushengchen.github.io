@@ -1,0 +1,182 @@
+:root {
+  color-scheme: light;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+  color: #24292f;
+  background: #fff;
+  line-height: 1.75;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+a {
+  color: #0969da;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.container {
+  width: min(900px, calc(100% - 32px));
+  margin: 0 auto;
+}
+
+.site-header {
+  border-bottom: 1px solid #d0d7de;
+}
+
+.header-inner {
+  min-height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.site-title {
+  color: inherit;
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+
+main {
+  min-height: calc(100vh - 130px);
+  padding-top: 32px;
+  padding-bottom: 48px;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  line-height: 1.35;
+}
+
+.intro {
+  margin-bottom: 36px;
+}
+
+.intro h1 {
+  margin-bottom: 4px;
+}
+
+.intro p,
+.post-meta,
+.post-list time {
+  color: #57606a;
+}
+
+.post-list {
+  list-style: none;
+  padding: 0;
+}
+
+.post-list li {
+  padding: 16px 0;
+  border-bottom: 1px solid #d8dee4;
+}
+
+.post-list li > a:first-of-type {
+  margin-left: 12px;
+  font-weight: 600;
+}
+
+.post-list p {
+  margin: 6px 0 0;
+  color: #57606a;
+}
+
+.category {
+  margin-left: 8px;
+  padding: 2px 8px;
+  border-radius: 12px;
+  background: #ddf4ff;
+  font-size: 0.8rem;
+  white-space: nowrap;
+}
+
+.post-header {
+  margin-bottom: 28px;
+}
+
+.post-header h1 {
+  margin-bottom: 8px;
+}
+
+.post-meta {
+  margin: 0;
+}
+
+.post-content {
+  overflow-wrap: anywhere;
+}
+
+.post-content img,
+.page-content img {
+  max-width: 100%;
+  height: auto;
+}
+
+.post-content pre {
+  overflow-x: auto;
+  padding: 16px;
+  border-radius: 6px;
+  background: #f6f8fa;
+}
+
+.post-content code {
+  padding: 0.15em 0.35em;
+  border-radius: 4px;
+  background: #f6f8fa;
+}
+
+.post-content pre code {
+  padding: 0;
+  background: transparent;
+}
+
+.post-content blockquote {
+  margin-left: 0;
+  padding-left: 16px;
+  border-left: 3px solid #d0d7de;
+  color: #57606a;
+}
+
+.post-navigation {
+  justify-content: space-between;
+  margin-top: 40px;
+  padding-top: 20px;
+  border-top: 1px solid #d8dee4;
+}
+
+.site-footer {
+  padding: 20px 0;
+  border-top: 1px solid #d0d7de;
+  color: #57606a;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 560px) {
+  .header-inner {
+    align-items: flex-start;
+    flex-direction: column;
+    padding: 12px 0;
+  }
+
+  nav {
+    gap: 14px;
+  }
+}

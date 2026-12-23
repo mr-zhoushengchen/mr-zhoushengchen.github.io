@@ -1,0 +1,18 @@
+---
+layout: default
+title: 分类
+---
+<h1>文章分类</h1>
+{% for category in site.categories %}
+  <section class="category-section" id="category-{{ category[0] | slugify }}">
+    <h2>{{ category[0] }}</h2>
+    <ul class="post-list">
+      {% for post in category[1] %}
+        <li>
+          <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%Y/%m/%d" }}</time>
+          <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+        </li>
+      {% endfor %}
+    </ul>
+  </section>
+{% endfor %}

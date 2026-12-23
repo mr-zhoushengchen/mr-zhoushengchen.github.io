@@ -1,0 +1,24 @@
+title: 水止君
+description: 水止以静，而后存之。
+url: https://mr-zhoushengchen.github.io
+baseurl: ""
+permalink: /:title.html
+markdown: kramdown
+highlighter: rouge
+
+plugins:
+  - jekyll-feed
+  - jekyll-sitemap
+
+feed:
+  path: atom.xml
+
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor

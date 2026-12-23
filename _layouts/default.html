@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{% if page.title %}{{ page.title }} - {% endif %}{{ site.title }}</title>
+    <meta name="description" content="{{ page.excerpt | default: site.description | strip_html | normalize_whitespace | escape }}">
+    <link rel="stylesheet" href="{{ '/assets/css/blog.css' | relative_url }}">
+    <link rel="alternate" type="application/atom+xml" title="{{ site.title }}" href="{{ '/atom.xml' | relative_url }}">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="site-title" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+        <nav aria-label="主导航">
+          <a href="{{ '/' | relative_url }}">首页</a>
+          <a href="{{ '/archives.html' | relative_url }}">归档</a>
+          <a href="{{ '/categories.html' | relative_url }}">分类</a>
+          <a href="{{ '/17218128111568.html' | relative_url }}">静态资源</a>
+        </nav>
+      </div>
+    </header>
+    <main class="container">
+      {{ content }}
+    </main>
+    <footer class="site-footer">
+      <div class="container">© {{ site.time | date: "%Y" }} {{ site.title }} · <a href="{{ '/atom.xml' | relative_url }}">订阅</a></div>
+    </footer>
+  </body>
+</html>
